@@ -1,28 +1,28 @@
 <template>
-  <svg 
-    :width="size" 
-    :height="size" 
-    fill="none" 
-    stroke="currentColor" 
+  <svg
+    :width="size"
+    :height="size"
+    fill="white"
     viewBox="0 0 24 24"
   >
-    <path 
-      stroke-linecap="round" 
-      stroke-linejoin="round" 
-      stroke-width="2" 
-      d="M7 16V4m0 0L3 8m4-4l4 4m6 0v12m0 0l4-4m-4 4l-4-4"
+    <path
+      d="M16 3L20 7M20 7H13M20 7V14M8 21L4 17M4 17H11M4 17V10"
+      stroke="white"
+      stroke-width="2"
+      stroke-linecap="round"
+      stroke-linejoin="round"
     />
   </svg>
 </template>
 
 <script>
 export default {
-  name: 'ShuffleIcon',
+  name: "ShuffleIcon",
   props: {
     size: {
       type: [String, Number],
-      default: 16
-    }
-  }
-}
+      default: 16,
+    },
+  },
+};
 </script>
